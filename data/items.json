@@ -1,0 +1,934 @@
+[
+  {
+    "id": "n8n",
+    "title": "n8n",
+    "category": "Workflow Automation",
+    "summary": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations. Built as a TypeScript-based Workflow Automation solution with 213.3k+ GitHub stars (n8n-io/n8n). Key focus areas include ai, apis, automation, cli.",
+    "pros": [
+      "Strong community adoption with 213,281+ GitHub stars and active maintenance on n8n-io/n8n",
+      "TypeScript codebase (Open-source license) ready for reproducible self-hosted deployment",
+      "Eliminates recurring per-task SaaS automation fees when self-hosted on a fixed-cost VPS",
+      "Supports ecosystem workflows covering ai, apis, automation"
+    ],
+    "cons": [
+      "Webhook triggers and cron workers require a persistent container runtime and reverse proxy SSL setup",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (custom/fair-code) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/n8n-io/n8n",
+    "affiliate_url": "https://www.digitalocean.com/?refcode=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T14:14:49.000Z"
+  },
+  {
+    "id": "autogpt",
+    "title": "AutoGPT",
+    "category": "Workflow Automation",
+    "summary": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access. Built as a Python-based Workflow Automation solution with 188.3k+ GitHub stars (Significant-Gravitas/AutoGPT). Key focus areas include agentic-ai, agentic-workflow, agents, ai.",
+    "pros": [
+      "Strong community adoption with 188,301+ GitHub stars and active maintenance on Significant-Gravitas/AutoGPT",
+      "Python codebase (Open-source license) ready for reproducible self-hosted deployment",
+      "Eliminates recurring per-task SaaS automation fees when self-hosted on a fixed-cost VPS",
+      "Supports ecosystem workflows covering agentic-ai, agentic-workflow, agents"
+    ],
+    "cons": [
+      "Webhook triggers and cron workers require a persistent container runtime and reverse proxy SSL setup",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (custom/fair-code) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/Significant-Gravitas/AutoGPT",
+    "affiliate_url": "https://www.vultr.com/?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T13:54:28.000Z"
+  },
+  {
+    "id": "open-webui",
+    "title": "open-webui",
+    "category": "AI & LLM Hosting",
+    "summary": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...). Built as a Svelte-based AI & LLM Hosting solution with 160.4k+ GitHub stars (open-webui/open-webui). Key focus areas include ai, llm, llm-ui, llm-webui.",
+    "pros": [
+      "Strong community adoption with 160,353+ GitHub stars and active maintenance on open-webui/open-webui",
+      "Svelte codebase (Open-source license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering ai, llm, llm-ui"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (custom/fair-code) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/open-webui/open-webui",
+    "affiliate_url": "https://www.cloudways.com/en/?id=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T09:06:18.000Z"
+  },
+  {
+    "id": "immich",
+    "title": "immich",
+    "category": "Media & Photos",
+    "summary": "High performance self-hosted photo and video management solution. Built as a TypeScript-based Media & Photos solution with 121k+ GitHub stars (immich-app/immich). Key focus areas include backup-tool, flutter, google-photos, google-photos-alternative.",
+    "pros": [
+      "Strong community adoption with 120,968+ GitHub stars and active maintenance on immich-app/immich",
+      "TypeScript codebase (AGPL-3.0 license) ready for reproducible self-hosted deployment",
+      "Replaces recurring cloud storage subscriptions with full-resolution self-hosted media ownership",
+      "Supports ecosystem workflows covering backup-tool, flutter, google-photos"
+    ],
+    "cons": [
+      "Requires fast NVMe or attached object storage and scheduled backups for irreplaceable user media",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (AGPL-3.0) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/immich-app/immich",
+    "affiliate_url": "https://www.hostinger.com/vps-hosting?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T03:34:05.000Z"
+  },
+  {
+    "id": "stirling-pdf",
+    "title": "Stirling-PDF",
+    "category": "Productivity & Knowledge",
+    "summary": "#1 PDF Application on GitHub that lets you edit PDFs on any device anywhere. Built as a TypeScript-based Productivity & Knowledge solution with 98.2k+ GitHub stars (Stirling-Tools/Stirling-PDF). Key focus areas include docker, hacktoberfest, java, pdf.",
+    "pros": [
+      "Strong community adoption with 98,230+ GitHub stars and active maintenance on Stirling-Tools/Stirling-PDF",
+      "TypeScript codebase (Open-source license) ready for reproducible self-hosted deployment",
+      "Gives individuals and teams private, portable workspace data without vendor lock-in",
+      "Supports ecosystem workflows covering docker, java, pdf"
+    ],
+    "cons": [
+      "Collaborative multi-user sync, SSO, and mobile offline access require careful server maintenance",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (custom/fair-code) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/Stirling-Tools/Stirling-PDF",
+    "affiliate_url": "https://www.digitalocean.com/?refcode=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T11:26:41.000Z"
+  },
+  {
+    "id": "uptime-kuma",
+    "title": "uptime-kuma",
+    "category": "Analytics & Monitoring",
+    "summary": "A fancy self-hosted monitoring tool. Built as a JavaScript-based Analytics & Monitoring solution with 95.3k+ GitHub stars (louislam/uptime-kuma). Key focus areas include docker, monitor, monitoring, responsive.",
+    "pros": [
+      "Strong community adoption with 95,255+ GitHub stars and active maintenance on louislam/uptime-kuma",
+      "JavaScript codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Provides real-time operational visibility without per-seat or per-event SaaS billing spikes",
+      "Supports ecosystem workflows covering docker, monitor, monitoring"
+    ],
+    "cons": [
+      "High-cardinality logs, metrics, and clickstream retention can consume significant disk I/O over time",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/louislam/uptime-kuma",
+    "affiliate_url": "https://www.vultr.com/?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T00:04:49.000Z"
+  },
+  {
+    "id": "netdata",
+    "title": "netdata",
+    "category": "Analytics & Monitoring",
+    "summary": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations. Built as a Go-based Analytics & Monitoring solution with 81.8k+ GitHub stars (netdata/netdata). Key focus areas include ai, anomaly-detection, dashboard, data-visualization.",
+    "pros": [
+      "Strong community adoption with 81,798+ GitHub stars and active maintenance on netdata/netdata",
+      "Go codebase (GPL-3.0 license) ready for reproducible self-hosted deployment",
+      "Provides real-time operational visibility without per-seat or per-event SaaS billing spikes",
+      "Supports ecosystem workflows covering ai, anomaly-detection, dashboard"
+    ],
+    "cons": [
+      "High-cardinality logs, metrics, and clickstream retention can consume significant disk I/O over time",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/netdata/netdata",
+    "affiliate_url": "https://www.cloudways.com/en/?id=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T12:25:10.000Z"
+  },
+  {
+    "id": "unsloth",
+    "title": "unsloth",
+    "category": "AI & LLM Hosting",
+    "summary": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. Built as a Python-based AI & LLM Hosting solution with 81.5k+ GitHub stars (unslothai/unsloth). Key focus areas include agent, ai, chatgpt, deepseek.",
+    "pros": [
+      "Strong community adoption with 81,482+ GitHub stars and active maintenance on unslothai/unsloth",
+      "Python codebase (Apache-2.0 license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering agent, ai, chatgpt"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/unslothai/unsloth",
+    "affiliate_url": "https://www.hostinger.com/vps-hosting?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T14:00:19.000Z"
+  },
+  {
+    "id": "coolify",
+    "title": "coolify",
+    "category": "Developer PaaS & Cloud",
+    "summary": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers. Built as a PHP-based Developer PaaS & Cloud solution with 67.9k+ GitHub stars (coollabsio/coolify). Key focus areas include coolify, databases, deployment, docker.",
+    "pros": [
+      "Strong community adoption with 67,911+ GitHub stars and active maintenance on coollabsio/coolify",
+      "PHP codebase (Apache-2.0 license) ready for reproducible self-hosted deployment",
+      "Delivers a repeatable Git-to-production deployment workflow on commodity VPS or bare-metal servers",
+      "Supports ecosystem workflows covering coolify, databases, deployment"
+    ],
+    "cons": [
+      "Initial firewall hardening, TLS certificates, and host OS security patching remain your responsibility",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/coollabsio/coolify",
+    "affiliate_url": "https://www.digitalocean.com/?refcode=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T11:23:48.000Z"
+  },
+  {
+    "id": "memos",
+    "title": "memos",
+    "category": "Productivity & Knowledge",
+    "summary": "Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays yours, and you choose what to keep private or share. Built as a TypeScript-based Productivity & Knowledge solution with 64.9k+ GitHub stars (usememos/memos). Key focus areas include docker, foss, go, markdown.",
+    "pros": [
+      "Strong community adoption with 64,915+ GitHub stars and active maintenance on usememos/memos",
+      "TypeScript codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Gives individuals and teams private, portable workspace data without vendor lock-in",
+      "Supports ecosystem workflows covering docker, foss, go"
+    ],
+    "cons": [
+      "Collaborative multi-user sync, SSO, and mobile offline access require careful server maintenance",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/usememos/memos",
+    "affiliate_url": "https://www.vultr.com/?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T04:37:51.000Z"
+  },
+  {
+    "id": "gitea",
+    "title": "gitea",
+    "category": "Developer PaaS & Cloud",
+    "summary": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD. Built as a Go-based Developer PaaS & Cloud solution with 59.5k+ GitHub stars (go-gitea/gitea). Key focus areas include bitbucket, cicd, devops, docker-registry-v2.",
+    "pros": [
+      "Strong community adoption with 59,505+ GitHub stars and active maintenance on go-gitea/gitea",
+      "Go codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Delivers a repeatable Git-to-production deployment workflow on commodity VPS or bare-metal servers",
+      "Supports ecosystem workflows covering bitbucket, cicd, devops"
+    ],
+    "cons": [
+      "Initial firewall hardening, TLS certificates, and host OS security patching remain your responsibility",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/go-gitea/gitea",
+    "affiliate_url": "https://www.cloudways.com/en/?id=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T14:10:54.000Z"
+  },
+  {
+    "id": "appwrite",
+    "title": "appwrite",
+    "category": "Developer PaaS & Cloud",
+    "summary": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more. Built as a TypeScript-based Developer PaaS & Cloud solution with 58.9k+ GitHub stars (appwrite/appwrite). Key focus areas include android, appwrite, backend, backend-as-a-service.",
+    "pros": [
+      "Strong community adoption with 58,909+ GitHub stars and active maintenance on appwrite/appwrite",
+      "TypeScript codebase (BSD-3-Clause license) ready for reproducible self-hosted deployment",
+      "Delivers a repeatable Git-to-production deployment workflow on commodity VPS or bare-metal servers",
+      "Supports ecosystem workflows covering android, appwrite, backend"
+    ],
+    "cons": [
+      "Initial firewall hardening, TLS certificates, and host OS security patching remain your responsibility",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/appwrite/appwrite",
+    "affiliate_url": "https://www.hostinger.com/vps-hosting?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T14:18:21.000Z"
+  },
+  {
+    "id": "serviette",
+    "title": "serviette",
+    "category": "AI & LLM Hosting",
+    "summary": "A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway. Built as a Python-based AI & LLM Hosting solution with 58.6k+ GitHub stars (pathwaycom/serviette). Key focus areas include chromadb, document-qa, document-search, duckdb.",
+    "pros": [
+      "Strong community adoption with 58,624+ GitHub stars and active maintenance on pathwaycom/serviette",
+      "Python codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering chromadb, document-qa, document-search"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/pathwaycom/serviette",
+    "affiliate_url": "https://www.digitalocean.com/?refcode=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-11-10T17:46:00.000Z"
+  },
+  {
+    "id": "new-api",
+    "title": "new-api",
+    "category": "AI & LLM Hosting",
+    "summary": "Open-source AI gateway. Self-hosted LLM gateway with OpenAI-, Claude- and Gemini-compatible APIs, model routing, access control, usage tracking and cost accounting. Built as a Go-based AI & LLM Hosting solution with 53.1k+ GitHub stars (QuantumNous/new-api). Key focus areas include ai-gateway, api-management, claude, deepseek.",
+    "pros": [
+      "Strong community adoption with 53,064+ GitHub stars and active maintenance on QuantumNous/new-api",
+      "Go codebase (AGPL-3.0 license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering ai-gateway, api-management, claude"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (AGPL-3.0) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/QuantumNous/new-api",
+    "affiliate_url": "https://www.vultr.com/?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T08:18:37.000Z"
+  },
+  {
+    "id": "clickhouse",
+    "title": "ClickHouse",
+    "category": "Analytics & Monitoring",
+    "summary": "ClickHouse® is a real-time analytics database management system. Built as a C++-based Analytics & Monitoring solution with 51.4k+ GitHub stars (ClickHouse/ClickHouse). Key focus areas include ai, analytics, big-data, clickhouse.",
+    "pros": [
+      "Strong community adoption with 51,400+ GitHub stars and active maintenance on ClickHouse/ClickHouse",
+      "C++ codebase (Apache-2.0 license) ready for reproducible self-hosted deployment",
+      "Provides real-time operational visibility without per-seat or per-event SaaS billing spikes",
+      "Supports ecosystem workflows covering ai, analytics, big-data"
+    ],
+    "cons": [
+      "High-cardinality logs, metrics, and clickstream retention can consume significant disk I/O over time",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/ClickHouse/ClickHouse",
+    "affiliate_url": "https://www.cloudways.com/en/?id=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T14:16:21.000Z"
+  },
+  {
+    "id": "nanobot",
+    "title": "nanobot",
+    "category": "AI & LLM Hosting",
+    "summary": "Your lightweight open-source personal agent. Built as a Python-based AI & LLM Hosting solution with 50.6k+ GitHub stars (HKUDS/nanobot). Key focus areas include agent-framework, ai-agent, ai-agents, chatbot.",
+    "pros": [
+      "Strong community adoption with 50,582+ GitHub stars and active maintenance on HKUDS/nanobot",
+      "Python codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering agent-framework, ai-agent, ai-agents"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/HKUDS/nanobot",
+    "affiliate_url": "https://www.hostinger.com/vps-hosting?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T13:50:07.000Z"
+  },
+  {
+    "id": "gogs",
+    "title": "gogs",
+    "category": "Developer PaaS & Cloud",
+    "summary": "The painless way to host your own Git service. Built as a Go-based Developer PaaS & Cloud solution with 48k+ GitHub stars (gogs/gogs). Key focus areas include agent-orchestration, agentic-ai, agentic-workflow, docker.",
+    "pros": [
+      "Strong community adoption with 48,033+ GitHub stars and active maintenance on gogs/gogs",
+      "Go codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Delivers a repeatable Git-to-production deployment workflow on commodity VPS or bare-metal servers",
+      "Supports ecosystem workflows covering agent-orchestration, agentic-ai, agentic-workflow"
+    ],
+    "cons": [
+      "Initial firewall hardening, TLS certificates, and host OS security patching remain your responsibility",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/gogs/gogs",
+    "affiliate_url": "https://www.digitalocean.com/?refcode=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-01T23:33:50.000Z"
+  },
+  {
+    "id": "librechat",
+    "title": "LibreChat",
+    "category": "AI & LLM Hosting",
+    "summary": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone. Built as a TypeScript-based AI & LLM Hosting solution with 47.9k+ GitHub stars (LibreChat-AI/LibreChat). Key focus areas include agentic-ai, ai, ai-agents, anthropic.",
+    "pros": [
+      "Strong community adoption with 47,881+ GitHub stars and active maintenance on LibreChat-AI/LibreChat",
+      "TypeScript codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering agentic-ai, ai, ai-agents"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/LibreChat-AI/LibreChat",
+    "affiliate_url": "https://www.vultr.com/?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T14:11:19.000Z"
+  },
+  {
+    "id": "siyuan",
+    "title": "siyuan",
+    "category": "Productivity & Knowledge",
+    "summary": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作. Built as a TypeScript-based Productivity & Knowledge solution with 47.6k+ GitHub stars (siyuan-note/siyuan). Key focus areas include agentic-ai, ai-agent, knowledge-base, local-first.",
+    "pros": [
+      "Strong community adoption with 47,562+ GitHub stars and active maintenance on siyuan-note/siyuan",
+      "TypeScript codebase (AGPL-3.0 license) ready for reproducible self-hosted deployment",
+      "Gives individuals and teams private, portable workspace data without vendor lock-in",
+      "Supports ecosystem workflows covering agentic-ai, ai-agent, knowledge-base"
+    ],
+    "cons": [
+      "Collaborative multi-user sync, SSO, and mobile offline access require careful server maintenance",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (AGPL-3.0) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/siyuan-note/siyuan",
+    "affiliate_url": "https://www.cloudways.com/en/?id=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T14:11:46.000Z"
+  },
+  {
+    "id": "jan",
+    "title": "jan",
+    "category": "AI & LLM Hosting",
+    "summary": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. Built as a Rust-based AI & LLM Hosting solution with 46.5k+ GitHub stars (janhq/jan). Key focus areas include chatgpt, gpt, llamacpp, llm.",
+    "pros": [
+      "Strong community adoption with 46,485+ GitHub stars and active maintenance on janhq/jan",
+      "Rust codebase (Open-source license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering chatgpt, gpt, llamacpp"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (custom/fair-code) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/janhq/jan",
+    "affiliate_url": "https://www.hostinger.com/vps-hosting?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-11-23T07:01:13.000Z"
+  },
+  {
+    "id": "reactive-resume",
+    "title": "reactive-resume",
+    "category": "Productivity & Knowledge",
+    "summary": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!. Built as a TypeScript-based Productivity & Knowledge solution with 46.4k+ GitHub stars (reactive-resume/reactive-resume). Key focus areas include agent-skills, ai, dsh-plugin, hacktoberfest.",
+    "pros": [
+      "Strong community adoption with 46,403+ GitHub stars and active maintenance on reactive-resume/reactive-resume",
+      "TypeScript codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Gives individuals and teams private, portable workspace data without vendor lock-in",
+      "Supports ecosystem workflows covering agent-skills, ai, dsh-plugin"
+    ],
+    "cons": [
+      "Collaborative multi-user sync, SSO, and mobile offline access require careful server maintenance",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/reactive-resume/reactive-resume",
+    "affiliate_url": "https://www.digitalocean.com/?refcode=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-03T22:11:48.000Z"
+  },
+  {
+    "id": "tooljet",
+    "title": "ToolJet",
+    "category": "Workflow Automation",
+    "summary": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀. Built as a HTML-based Workflow Automation solution with 41.4k+ GitHub stars (ToolJet/ToolJet). Key focus areas include ai-app-builder, docker, internal-applications, internal-project.",
+    "pros": [
+      "Strong community adoption with 41,364+ GitHub stars and active maintenance on ToolJet/ToolJet",
+      "HTML codebase (AGPL-3.0 license) ready for reproducible self-hosted deployment",
+      "Eliminates recurring per-task SaaS automation fees when self-hosted on a fixed-cost VPS",
+      "Supports ecosystem workflows covering ai-app-builder, docker, internal-applications"
+    ],
+    "cons": [
+      "Webhook triggers and cron workers require a persistent container runtime and reverse proxy SSL setup",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (AGPL-3.0) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/ToolJet/ToolJet",
+    "affiliate_url": "https://www.vultr.com/?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T12:32:37.000Z"
+  },
+  {
+    "id": "appsmith",
+    "title": "appsmith",
+    "category": "Workflow Automation",
+    "summary": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API. Built as a TypeScript-based Workflow Automation solution with 41.3k+ GitHub stars (appsmithorg/appsmith). Key focus areas include admin-dashboard, admin-panels, app-builder, automation.",
+    "pros": [
+      "Strong community adoption with 41,346+ GitHub stars and active maintenance on appsmithorg/appsmith",
+      "TypeScript codebase (Apache-2.0 license) ready for reproducible self-hosted deployment",
+      "Eliminates recurring per-task SaaS automation fees when self-hosted on a fixed-cost VPS",
+      "Supports ecosystem workflows covering admin-dashboard, admin-panels, app-builder"
+    ],
+    "cons": [
+      "Webhook triggers and cron workers require a persistent container runtime and reverse proxy SSL setup",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/appsmithorg/appsmith",
+    "affiliate_url": "https://www.cloudways.com/en/?id=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-05T15:51:23.000Z"
+  },
+  {
+    "id": "photoprism",
+    "title": "photoprism",
+    "category": "Media & Photos",
+    "summary": "AI-Powered Photos App 🌈💎✨. Built as a Go-based Media & Photos solution with 40.5k+ GitHub stars (photoprism/photoprism). Key focus areas include ai, golang, google-photos, machine-learning.",
+    "pros": [
+      "Strong community adoption with 40,514+ GitHub stars and active maintenance on photoprism/photoprism",
+      "Go codebase (Open-source license) ready for reproducible self-hosted deployment",
+      "Replaces recurring cloud storage subscriptions with full-resolution self-hosted media ownership",
+      "Supports ecosystem workflows covering ai, golang, google-photos"
+    ],
+    "cons": [
+      "Requires fast NVMe or attached object storage and scheduled backups for irreplaceable user media",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (custom/fair-code) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/photoprism/photoprism",
+    "affiliate_url": "https://www.hostinger.com/vps-hosting?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T14:11:14.000Z"
+  },
+  {
+    "id": "trilium",
+    "title": "Trilium",
+    "category": "Productivity & Knowledge",
+    "summary": "Build your personal knowledge base with Trilium Notes. Built as a TypeScript-based Productivity & Knowledge solution with 39.3k+ GitHub stars (TriliumNext/Trilium). Key focus areas include electron, electron-app, knowledge-base, knowledge-graph.",
+    "pros": [
+      "Strong community adoption with 39,323+ GitHub stars and active maintenance on TriliumNext/Trilium",
+      "TypeScript codebase (AGPL-3.0 license) ready for reproducible self-hosted deployment",
+      "Gives individuals and teams private, portable workspace data without vendor lock-in",
+      "Supports ecosystem workflows covering electron, electron-app, knowledge-base"
+    ],
+    "cons": [
+      "Collaborative multi-user sync, SSO, and mobile offline access require careful server maintenance",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (AGPL-3.0) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/TriliumNext/Trilium",
+    "affiliate_url": "https://www.digitalocean.com/?refcode=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T12:23:34.000Z"
+  },
+  {
+    "id": "dokploy",
+    "title": "dokploy",
+    "category": "Developer PaaS & Cloud",
+    "summary": "Open Source Alternative to Vercel, Netlify and Heroku. Built as a TypeScript-based Developer PaaS & Cloud solution with 38.9k+ GitHub stars (Dokploy/dokploy). Key focus areas include agents, ai, backend, backups.",
+    "pros": [
+      "Strong community adoption with 38,920+ GitHub stars and active maintenance on Dokploy/dokploy",
+      "TypeScript codebase (Open-source license) ready for reproducible self-hosted deployment",
+      "Delivers a repeatable Git-to-production deployment workflow on commodity VPS or bare-metal servers",
+      "Supports ecosystem workflows covering agents, ai, backend"
+    ],
+    "cons": [
+      "Initial firewall hardening, TLS certificates, and host OS security patching remain your responsibility",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (custom/fair-code) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/Dokploy/dokploy",
+    "affiliate_url": "https://www.vultr.com/?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-04T15:46:37.000Z"
+  },
+  {
+    "id": "qwenpaw",
+    "title": "QwenPaw",
+    "category": "AI & LLM Hosting",
+    "summary": "Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports multiple chat apps with easily extensible capabilities. Built as a Python-based AI & LLM Hosting solution with 38.5k+ GitHub stars (agentscope-ai/QwenPaw). Key focus areas include agent, agent-harness, agentscope, ai-agent.",
+    "pros": [
+      "Strong community adoption with 38,533+ GitHub stars and active maintenance on agentscope-ai/QwenPaw",
+      "Python codebase (Apache-2.0 license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering agent, agent-harness, agentscope"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/agentscope-ai/QwenPaw",
+    "affiliate_url": "https://www.cloudways.com/en/?id=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-04T10:14:27.000Z"
+  },
+  {
+    "id": "glance",
+    "title": "glance",
+    "category": "Analytics & Monitoring",
+    "summary": "A self-hosted dashboard that puts all your feeds in one place. Built as a Go-based Analytics & Monitoring solution with 38.5k+ GitHub stars (glanceapp/glance). Key focus areas include aggregator, dashboard, docker, feed-reader.",
+    "pros": [
+      "Strong community adoption with 38,513+ GitHub stars and active maintenance on glanceapp/glance",
+      "Go codebase (AGPL-3.0 license) ready for reproducible self-hosted deployment",
+      "Provides real-time operational visibility without per-seat or per-event SaaS billing spikes",
+      "Supports ecosystem workflows covering aggregator, dashboard, docker"
+    ],
+    "cons": [
+      "High-cardinality logs, metrics, and clickstream retention can consume significant disk I/O over time",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (AGPL-3.0) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/glanceapp/glance",
+    "affiliate_url": "https://www.hostinger.com/vps-hosting?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-11-29T21:54:07.000Z"
+  },
+  {
+    "id": "khoj",
+    "title": "khoj",
+    "category": "AI & LLM Hosting",
+    "summary": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free. Built as a Python-based AI & LLM Hosting solution with 38.4k+ GitHub stars (khoj-ai/khoj). Key focus areas include agent, ai, assistant, chat.",
+    "pros": [
+      "Strong community adoption with 38,370+ GitHub stars and active maintenance on khoj-ai/khoj",
+      "Python codebase (AGPL-3.0 license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering agent, ai, assistant"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (AGPL-3.0) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/khoj-ai/khoj",
+    "affiliate_url": "https://www.digitalocean.com/?refcode=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-08-02T01:55:40.000Z"
+  },
+  {
+    "id": "langfuse",
+    "title": "langfuse",
+    "category": "Analytics & Monitoring",
+    "summary": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud. Built as a TypeScript-based Analytics & Monitoring solution with 38.3k+ GitHub stars (langfuse/langfuse). Key focus areas include ai-gateway, analytics, evaluation, gateway.",
+    "pros": [
+      "Strong community adoption with 38,272+ GitHub stars and active maintenance on langfuse/langfuse",
+      "TypeScript codebase (Open-source license) ready for reproducible self-hosted deployment",
+      "Provides real-time operational visibility without per-seat or per-event SaaS billing spikes",
+      "Supports ecosystem workflows covering ai-gateway, analytics, evaluation"
+    ],
+    "cons": [
+      "High-cardinality logs, metrics, and clickstream retention can consume significant disk I/O over time",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (custom/fair-code) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/langfuse/langfuse",
+    "affiliate_url": "https://www.vultr.com/?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T06:18:04.000Z"
+  },
+  {
+    "id": "casaos",
+    "title": "CasaOS",
+    "category": "Developer PaaS & Cloud",
+    "summary": "CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system. Built as a Go-based Developer PaaS & Cloud solution with 37.8k+ GitHub stars (IceWhaleTech/CasaOS). Key focus areas include casaos, docker, golang, home-automation.",
+    "pros": [
+      "Strong community adoption with 37,807+ GitHub stars and active maintenance on IceWhaleTech/CasaOS",
+      "Go codebase (Apache-2.0 license) ready for reproducible self-hosted deployment",
+      "Delivers a repeatable Git-to-production deployment workflow on commodity VPS or bare-metal servers",
+      "Supports ecosystem workflows covering casaos, docker, golang"
+    ],
+    "cons": [
+      "Initial firewall hardening, TLS certificates, and host OS security patching remain your responsibility",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/IceWhaleTech/CasaOS",
+    "affiliate_url": "https://www.cloudways.com/en/?id=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-11-17T03:51:16.000Z"
+  },
+  {
+    "id": "changedetection-io",
+    "title": "changedetection.io",
+    "category": "Workflow Automation",
+    "summary": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring— MCP included! all for free or enjoy our SaaS plan!. Built as a Python-based Workflow Automation solution with 36.3k+ GitHub stars (dgtlmoon/changedetection.io). Key focus areas include back-in-stock, change-alert, change-detection, change-monitoring.",
+    "pros": [
+      "Strong community adoption with 36,250+ GitHub stars and active maintenance on dgtlmoon/changedetection.io",
+      "Python codebase (Apache-2.0 license) ready for reproducible self-hosted deployment",
+      "Eliminates recurring per-task SaaS automation fees when self-hosted on a fixed-cost VPS",
+      "Supports ecosystem workflows covering back-in-stock, change-alert, change-detection"
+    ],
+    "cons": [
+      "Webhook triggers and cron workers require a persistent container runtime and reverse proxy SSL setup",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/dgtlmoon/changedetection.io",
+    "affiliate_url": "https://www.hostinger.com/vps-hosting?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-04T13:36:12.000Z"
+  },
+  {
+    "id": "filebrowser",
+    "title": "filebrowser",
+    "category": "Productivity & Knowledge",
+    "summary": "File Browser provides a file managing interface within a specified directory and it can be used to upload, delete, preview and edit your files. Built as a Go-based Productivity & Knowledge solution with 35.8k+ GitHub stars (filebrowser/filebrowser). Key focus areas include file-browser, file-manager, file-sharing, go.",
+    "pros": [
+      "Strong community adoption with 35,816+ GitHub stars and active maintenance on filebrowser/filebrowser",
+      "Go codebase (Apache-2.0 license) ready for reproducible self-hosted deployment",
+      "Gives individuals and teams private, portable workspace data without vendor lock-in",
+      "Supports ecosystem workflows covering file-browser, file-manager, file-sharing"
+    ],
+    "cons": [
+      "Collaborative multi-user sync, SSO, and mobile offline access require careful server maintenance",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/filebrowser/filebrowser",
+    "affiliate_url": "https://www.digitalocean.com/?refcode=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-07-31T10:06:58.000Z"
+  },
+  {
+    "id": "pentagi",
+    "title": "pentagi",
+    "category": "AI & LLM Hosting",
+    "summary": "Fully autonomous AI Agents system capable of performing complex penetration testing tasks. Built as a Go-based AI & LLM Hosting solution with 35.8k+ GitHub stars (vxcontrol/pentagi). Key focus areas include ai-agents, ai-security-tool, anthropic, autonomous-agents.",
+    "pros": [
+      "Strong community adoption with 35,775+ GitHub stars and active maintenance on vxcontrol/pentagi",
+      "Go codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering ai-agents, ai-security-tool, anthropic"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/vxcontrol/pentagi",
+    "affiliate_url": "https://www.vultr.com/?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-05T20:30:29.000Z"
+  },
+  {
+    "id": "homepage",
+    "title": "homepage",
+    "category": "Analytics & Monitoring",
+    "summary": "A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations. Built as a JavaScript-based Analytics & Monitoring solution with 34k+ GitHub stars (gethomepage/homepage). Key focus areas include docker, homepage, nextjs, node.",
+    "pros": [
+      "Strong community adoption with 33,969+ GitHub stars and active maintenance on gethomepage/homepage",
+      "JavaScript codebase (GPL-3.0 license) ready for reproducible self-hosted deployment",
+      "Provides real-time operational visibility without per-seat or per-event SaaS billing spikes",
+      "Supports ecosystem workflows covering docker, homepage, nextjs"
+    ],
+    "cons": [
+      "High-cardinality logs, metrics, and clickstream retention can consume significant disk I/O over time",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/gethomepage/homepage",
+    "affiliate_url": "https://www.cloudways.com/en/?id=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T12:16:15.000Z"
+  },
+  {
+    "id": "yesplaymusic",
+    "title": "YesPlayMusic",
+    "category": "Media & Photos",
+    "summary": "All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support. Built as a Dart-based Media & Photos solution with 33.9k+ GitHub stars (qier222/YesPlayMusic). Key focus areas include desktop-app, emby, flutter, javascript.",
+    "pros": [
+      "Strong community adoption with 33,910+ GitHub stars and active maintenance on qier222/YesPlayMusic",
+      "Dart codebase (GPL-3.0 license) ready for reproducible self-hosted deployment",
+      "Replaces recurring cloud storage subscriptions with full-resolution self-hosted media ownership",
+      "Supports ecosystem workflows covering desktop-app, emby, flutter"
+    ],
+    "cons": [
+      "Requires fast NVMe or attached object storage and scheduled backups for irreplaceable user media",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/qier222/YesPlayMusic",
+    "affiliate_url": "https://www.hostinger.com/vps-hosting?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T08:53:52.000Z"
+  },
+  {
+    "id": "onyx",
+    "title": "onyx",
+    "category": "AI & LLM Hosting",
+    "summary": "Open Source AI Platform - AI Chat with advanced features that works with every LLM. Built as a Python-based AI & LLM Hosting solution with 33.7k+ GitHub stars (onyx-dot-app/onyx). Key focus areas include ai, ai-chat, chatgpt, chatui.",
+    "pros": [
+      "Strong community adoption with 33,689+ GitHub stars and active maintenance on onyx-dot-app/onyx",
+      "Python codebase (Open-source license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering ai, ai-chat, chatgpt"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (custom/fair-code) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/onyx-dot-app/onyx",
+    "affiliate_url": "https://www.digitalocean.com/?refcode=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T14:11:50.000Z"
+  },
+  {
+    "id": "meetily",
+    "title": "meetily",
+    "category": "Productivity & Knowledge",
+    "summary": "Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai. Built as a Rust-based Productivity & Knowledge solution with 33.3k+ GitHub stars (Zackriya-Solutions/meetily). Key focus areas include ai, ai-meeting-assistant, llm, local-ai.",
+    "pros": [
+      "Strong community adoption with 33,309+ GitHub stars and active maintenance on Zackriya-Solutions/meetily",
+      "Rust codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Gives individuals and teams private, portable workspace data without vendor lock-in",
+      "Supports ecosystem workflows covering ai, ai-meeting-assistant, llm"
+    ],
+    "cons": [
+      "Collaborative multi-user sync, SSO, and mobile offline access require careful server maintenance",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/Zackriya-Solutions/meetily",
+    "affiliate_url": "https://www.vultr.com/?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-03T16:16:47.000Z"
+  },
+  {
+    "id": "signoz",
+    "title": "signoz",
+    "category": "Analytics & Monitoring",
+    "summary": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps. Built as a TypeScript-based Analytics & Monitoring solution with 32.8k+ GitHub stars (SigNoz/signoz). Key focus areas include apm, application-monitoring, distributed-tracing, go.",
+    "pros": [
+      "Strong community adoption with 32,795+ GitHub stars and active maintenance on SigNoz/signoz",
+      "TypeScript codebase (Open-source license) ready for reproducible self-hosted deployment",
+      "Provides real-time operational visibility without per-seat or per-event SaaS billing spikes",
+      "Supports ecosystem workflows covering apm, application-monitoring, distributed-tracing"
+    ],
+    "cons": [
+      "High-cardinality logs, metrics, and clickstream retention can consume significant disk I/O over time",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (custom/fair-code) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/SigNoz/signoz",
+    "affiliate_url": "https://www.cloudways.com/en/?id=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-04T16:03:28.000Z"
+  },
+  {
+    "id": "dokku",
+    "title": "dokku",
+    "category": "Developer PaaS & Cloud",
+    "summary": "A docker-powered PaaS that helps you build and manage the lifecycle of applications. Built as a Go-based Developer PaaS & Cloud solution with 32.3k+ GitHub stars (dokku/dokku). Key focus areas include buildpack, containers, devops, docker.",
+    "pros": [
+      "Strong community adoption with 32,256+ GitHub stars and active maintenance on dokku/dokku",
+      "Go codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Delivers a repeatable Git-to-production deployment workflow on commodity VPS or bare-metal servers",
+      "Supports ecosystem workflows covering buildpack, containers, devops"
+    ],
+    "cons": [
+      "Initial firewall hardening, TLS certificates, and host OS security patching remain your responsibility",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/dokku/dokku",
+    "affiliate_url": "https://www.hostinger.com/vps-hosting?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-04T22:24:01.000Z"
+  },
+  {
+    "id": "nanoclaw",
+    "title": "nanoclaw",
+    "category": "AI & LLM Hosting",
+    "summary": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more. Built as a TypeScript-based AI & LLM Hosting solution with 31.2k+ GitHub stars (nanocoai/nanoclaw). Key focus areas include ai-agents, ai-assistant, claude-code, claude-skills.",
+    "pros": [
+      "Strong community adoption with 31,217+ GitHub stars and active maintenance on nanocoai/nanoclaw",
+      "TypeScript codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering ai-agents, ai-assistant, claude-code"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/nanocoai/nanoclaw",
+    "affiliate_url": "https://www.digitalocean.com/?refcode=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-05T12:25:49.000Z"
+  },
+  {
+    "id": "karakeep",
+    "title": "karakeep",
+    "category": "Productivity & Knowledge",
+    "summary": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search. Built as a TypeScript-based Productivity & Knowledge solution with 31.1k+ GitHub stars (karakeep-app/karakeep). Key focus areas include bookmark-manager, bookmarks, bookmarks-manager, nextjs.",
+    "pros": [
+      "Strong community adoption with 31,064+ GitHub stars and active maintenance on karakeep-app/karakeep",
+      "TypeScript codebase (AGPL-3.0 license) ready for reproducible self-hosted deployment",
+      "Gives individuals and teams private, portable workspace data without vendor lock-in",
+      "Supports ecosystem workflows covering bookmark-manager, bookmarks, bookmarks-manager"
+    ],
+    "cons": [
+      "Collaborative multi-user sync, SSO, and mobile offline access require careful server maintenance",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (AGPL-3.0) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/karakeep-app/karakeep",
+    "affiliate_url": "https://www.vultr.com/?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T11:32:09.000Z"
+  },
+  {
+    "id": "openmausbot",
+    "title": "OpenMausBot",
+    "category": "Workflow Automation",
+    "summary": "Open-source Grok Bot alternative with a virtual machine that bots can use. Built as a TypeScript-based Workflow Automation solution with 30.9k+ GitHub stars (milind-soni/OpenMausBot). Key focus areas include ai-agents, claude-code, codex, computer-use.",
+    "pros": [
+      "Strong community adoption with 30,947+ GitHub stars and active maintenance on milind-soni/OpenMausBot",
+      "TypeScript codebase (Apache-2.0 license) ready for reproducible self-hosted deployment",
+      "Eliminates recurring per-task SaaS automation fees when self-hosted on a fixed-cost VPS",
+      "Supports ecosystem workflows covering ai-agents, claude-code, codex"
+    ],
+    "cons": [
+      "Webhook triggers and cron workers require a persistent container runtime and reverse proxy SSL setup",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/milind-soni/OpenMausBot",
+    "affiliate_url": "https://www.cloudways.com/en/?id=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T14:18:00.000Z"
+  },
+  {
+    "id": "proxmoxve",
+    "title": "Proxmox VE Helper-Scripts",
+    "category": "Developer PaaS & Cloud",
+    "summary": "Proxmox VE Helper-Scripts (Community Edition). Built as a Shell-based Developer PaaS & Cloud solution with 30.3k+ GitHub stars (community-scripts/ProxmoxVE). Key focus areas include alpine, authentification, container, debian.",
+    "pros": [
+      "Strong community adoption with 30,267+ GitHub stars and active maintenance on community-scripts/ProxmoxVE",
+      "Shell codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Delivers a repeatable Git-to-production deployment workflow on commodity VPS or bare-metal servers",
+      "Supports ecosystem workflows covering alpine, authentification, container"
+    ],
+    "cons": [
+      "Initial firewall hardening, TLS certificates, and host OS security patching remain your responsibility",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/community-scripts/ProxmoxVE",
+    "affiliate_url": "https://www.hostinger.com/vps-hosting?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T11:08:24.000Z"
+  },
+  {
+    "id": "plausible-analytics",
+    "title": "Plausible Analytics",
+    "category": "Analytics & Monitoring",
+    "summary": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. Built as a Elixir-based Analytics & Monitoring solution with 30k+ GitHub stars (plausible/analytics). Key focus areas include analytics, analytics-dashboard, clickhouse, elixir.",
+    "pros": [
+      "Strong community adoption with 30,029+ GitHub stars and active maintenance on plausible/analytics",
+      "Elixir codebase (AGPL-3.0 license) ready for reproducible self-hosted deployment",
+      "Provides real-time operational visibility without per-seat or per-event SaaS billing spikes",
+      "Supports ecosystem workflows covering analytics, analytics-dashboard, clickhouse"
+    ],
+    "cons": [
+      "High-cardinality logs, metrics, and clickstream retention can consume significant disk I/O over time",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (AGPL-3.0) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/plausible/analytics",
+    "affiliate_url": "https://www.digitalocean.com/?refcode=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-04T04:52:42.000Z"
+  },
+  {
+    "id": "setup-ipsec-vpn",
+    "title": "IPsec VPN Server",
+    "category": "Developer PaaS & Cloud",
+    "summary": "Set up your own IPsec VPN server in just a few minutes, with IPsec/L2TP, Cisco IPsec and IKEv2. Supports Ubuntu, Debian, CentOS/RHEL, Alpine Linux and Raspberry Pi OS. Includes client config and management scripts. Built as a Shell-based Developer PaaS & Cloud solution with 29.2k+ GitHub stars (hwdsl2/setup-ipsec-vpn). Key focus areas include alpine-linux, bash, cisco-ipsec, debian.",
+    "pros": [
+      "Strong community adoption with 29,207+ GitHub stars and active maintenance on hwdsl2/setup-ipsec-vpn",
+      "Shell codebase (Open-source license) ready for reproducible self-hosted deployment",
+      "Delivers a repeatable Git-to-production deployment workflow on commodity VPS or bare-metal servers",
+      "Supports ecosystem workflows covering alpine-linux, bash, cisco-ipsec"
+    ],
+    "cons": [
+      "Initial firewall hardening, TLS certificates, and host OS security patching remain your responsibility",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation",
+      "Licensing terms (custom/fair-code) should be reviewed before commercial redistribution"
+    ],
+    "source_url": "https://github.com/hwdsl2/setup-ipsec-vpn",
+    "affiliate_url": "https://www.vultr.com/?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-03T00:56:00.000Z"
+  },
+  {
+    "id": "archivebox",
+    "title": "ArchiveBox",
+    "category": "Media & Photos",
+    "summary": "🗃 Open source self-hosted web archiving. Takes URLs/browser history/bookmarks/Pocket/Pinboard/etc., saves HTML, JS, PDFs, media, and more... Built as a Python-based Media & Photos solution with 29.2k+ GitHub stars (ArchiveBox/ArchiveBox). Key focus areas include archivebox, backups, bookmark-archiver, browser-bookmarks.",
+    "pros": [
+      "Strong community adoption with 29,165+ GitHub stars and active maintenance on ArchiveBox/ArchiveBox",
+      "Python codebase (MIT license) ready for reproducible self-hosted deployment",
+      "Replaces recurring cloud storage subscriptions with full-resolution self-hosted media ownership",
+      "Supports ecosystem workflows covering archivebox, backups, bookmark-archiver"
+    ],
+    "cons": [
+      "Requires fast NVMe or attached object storage and scheduled backups for irreplaceable user media",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/ArchiveBox/ArchiveBox",
+    "affiliate_url": "https://www.cloudways.com/en/?id=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T11:32:24.000Z"
+  },
+  {
+    "id": "mlflow",
+    "title": "mlflow",
+    "category": "AI & LLM Hosting",
+    "summary": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data. Built as a Python-based AI & LLM Hosting solution with 29.1k+ GitHub stars (mlflow/mlflow). Key focus areas include agentops, agents, ai, ai-governance.",
+    "pros": [
+      "Strong community adoption with 29,101+ GitHub stars and active maintenance on mlflow/mlflow",
+      "Python codebase (Apache-2.0 license) ready for reproducible self-hosted deployment",
+      "Keeps prompts, embeddings, and proprietary documents on infrastructure you control",
+      "Supports ecosystem workflows covering agentops, agents, ai"
+    ],
+    "cons": [
+      "Local model inference demands high RAM or GPU VRAM unless routed to external model APIs",
+      "Requires manual container upgrades, monitoring, and off-site database/volume backup automation"
+    ],
+    "source_url": "https://github.com/mlflow/mlflow",
+    "affiliate_url": "https://www.hostinger.com/vps-hosting?ref=AFFILIATE_TAG_PLACEHOLDER",
+    "last_updated": "2026-12-06T14:18:16.000Z"
+  }
+]
