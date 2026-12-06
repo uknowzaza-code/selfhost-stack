@@ -1,0 +1,53 @@
+name: Weekly Self-Hosted Tools Sync
+
+on:
+  schedule:
+    # Every Monday at 07:00 Asia/Bangkok (00:00 UTC)
+    - cron: '0 0 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync latest repositories from GitHub Search API
+        run: npm run sync:data
+
+      - name: Validate data and content schemas
+        run: |
+          npm run validate:data
+          npm run validate:content
+
+      - name: Typecheck, lint, build, and test
+        run: |
+          npm run typecheck
+          npm run lint
+          npm run build
+          npm test
+
+      - name: Commit and push updated data if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git diff --quiet data/items.json; then
+            echo "No changes in data/items.json."
+          else
+            git add data/items.json
+            git commit -m "chore: automated weekly self-hosted tools sync"
+            git push origin main
+          fi
