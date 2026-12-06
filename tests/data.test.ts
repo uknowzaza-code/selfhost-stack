@@ -84,4 +84,13 @@ describe('src/lib/data.ts and monetization helpers', () => {
       'https://www.digitalocean.com/?refcode=selfhost-partner-42',
     );
   });
+
+  it('resolveAffiliateUrl preserves existing referral parameters like Railway referralCode', () => {
+    delete process.env.NEXT_PUBLIC_AFFILIATE_TAG;
+    const railwayUrl = 'https://railway.com?referralCode=lRTzFs';
+    expect(resolveAffiliateUrl(railwayUrl)).toBe(railwayUrl);
+
+    process.env.NEXT_PUBLIC_AFFILIATE_TAG = 'ignored-tag';
+    expect(resolveAffiliateUrl(railwayUrl)).toBe(railwayUrl);
+  });
 });
