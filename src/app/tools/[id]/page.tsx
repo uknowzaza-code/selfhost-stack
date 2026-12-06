@@ -11,7 +11,7 @@ import {
   getRelatedItems,
   slugifyCategory,
 } from '@/lib/data';
-import { getHostLabelFromUrl, RECOMMENDED_HOSTS, SITE_NAME } from '@/lib/monetization';
+import { getHostLabelFromUrl, RAILWAY_AFFILIATE_URL, RECOMMENDED_HOSTS, SITE_NAME } from '@/lib/monetization';
 
 interface ToolPageProps {
   params: Promise<{ id: string }>;
@@ -96,6 +96,11 @@ export default async function ToolDetailPage({ params }: ToolPageProps) {
 
         <div className="mt-6 flex flex-wrap items-center gap-3">
           <AffiliateCta url={item.affiliate_url} label={`Deploy ${item.title} on ${hostName}`} />
+          <AffiliateCta
+            url={RAILWAY_AFFILIATE_URL}
+            label="1-Click on Railway ($20 Credit)"
+            variant="secondary"
+          />
           <a
             href={item.source_url}
             target="_blank"
