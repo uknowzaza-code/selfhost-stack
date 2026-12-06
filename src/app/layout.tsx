@@ -16,6 +16,9 @@ export const metadata: Metadata = {
   icons: {
     icon: '/favicon.svg',
   },
+  verification: {
+    google: 'qAtqrBvCbafh2HDguG63JCHG-8F5jFiWAzMa2kPK1XY',
+  },
   openGraph: {
     type: 'website',
     siteName: SITE_NAME,
