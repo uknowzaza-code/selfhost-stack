@@ -5,7 +5,7 @@ import { AdSlot } from '@/components/AdSlot';
 import { AffiliateCta } from '@/components/AffiliateCta';
 import { ToolCard } from '@/components/ToolCard';
 import { getAllCategories, getAllGuides, getCategoryBySlug } from '@/lib/data';
-import { SITE_NAME } from '@/lib/monetization';
+import { RAILWAY_AFFILIATE_URL, SITE_NAME } from '@/lib/monetization';
 
 interface BestCategoryPageProps {
   params: Promise<{ category: string }>;
@@ -86,6 +86,12 @@ export default async function BestCategoryPage({ params }: BestCategoryPageProps
         <p className="mt-3 max-w-3xl text-base leading-relaxed text-slate-300">
           {resolved.description}
         </p>
+        <div className="mt-5 flex flex-wrap items-center gap-3">
+          <AffiliateCta
+            url={RAILWAY_AFFILIATE_URL}
+            label={`Deploy ${resolved.name} in 1 click on Railway ($20 Credit)`}
+          />
+        </div>
       </header>
 
       <AdSlot slot="leaderboard" />
