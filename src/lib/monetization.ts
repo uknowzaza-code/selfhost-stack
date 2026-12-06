@@ -19,6 +19,16 @@ export interface RecommendedHost {
 
 export const RECOMMENDED_HOSTS: RecommendedHost[] = [
   {
+    id: 'railway',
+    name: 'Railway',
+    tagline: 'Instant 1-click Docker & Git deploys ($20 free credit)',
+    startingPrice: '$5/mo',
+    specs: 'Usage-based · Auto SSL · 1-Click Templates',
+    bestFor: 'Fastest 1-click self-hosted apps without Linux server ops',
+    badge: 'Instant Deploy',
+    affiliateUrl: 'https://railway.com?referralCode=lRTzFs',
+  },
+  {
     id: 'digitalocean',
     name: 'DigitalOcean',
     tagline: 'Developer-friendly Droplets & 1-Click Docker apps',
@@ -81,6 +91,7 @@ export function resolveAffiliateUrl(url: string): string {
 
 export function getHostLabelFromUrl(url: string): string {
   const lower = url.toLowerCase();
+  if (lower.includes('railway')) return 'Railway';
   if (lower.includes('digitalocean')) return 'DigitalOcean';
   if (lower.includes('vultr')) return 'Vultr';
   if (lower.includes('hostinger')) return 'Hostinger VPS';
