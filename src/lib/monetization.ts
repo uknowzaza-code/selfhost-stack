@@ -1,5 +1,13 @@
 export const AFFILIATE_TAG_PLACEHOLDER = 'AFFILIATE_TAG_PLACEHOLDER';
 
+export const RAILWAY_AFFILIATE_URL = 'https://railway.com?referralCode=lRTzFs';
+
+export const ADSENSE_CLIENT_ID =
+  process.env.NEXT_PUBLIC_ADSENSE_CLIENT?.trim() || '';
+
+export const ETHICALADS_PUBLISHER =
+  process.env.NEXT_PUBLIC_ETHICALADS_PUBLISHER?.trim() || '';
+
 export const SITE_NAME = 'SelfHost Stack';
 
 export const SITE_URL =
@@ -26,7 +34,7 @@ export const RECOMMENDED_HOSTS: RecommendedHost[] = [
     specs: 'Usage-based · Auto SSL · 1-Click Templates',
     bestFor: 'Fastest 1-click self-hosted apps without Linux server ops',
     badge: 'Instant Deploy',
-    affiliateUrl: 'https://railway.com?referralCode=lRTzFs',
+    affiliateUrl: RAILWAY_AFFILIATE_URL,
   },
   {
     id: 'digitalocean',
@@ -82,8 +90,17 @@ export function resolveAffiliateUrl(url: string): string {
   }
   try {
     const parsed = new URL(url);
-    parsed.searchParams.set('ref', tag);
-    return parsed.toString();
+    const hasReferralParam = ['referralCode', 'ref', 'refcode', 'id'].some((key) =>
+      parsed.searchParams.has(key)
+    );
+    if (hasReferralParam) {
+      return url;
+    }
+    if (tag !== AFFILIATE_TAG_PLACEHOLDER) {
+      parsed.searchParams.set('ref', tag);
+      return parsed.toString();
+    }
+    return url;
   } catch {
     return url;
   }
