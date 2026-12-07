@@ -13,27 +13,46 @@ interface AdSlotProps {
 
 const SLOT_CONFIG: Record<
   AdSlotVariant,
-  { minHeightClass: string; dimensions: string; label: string }
+  {
+    minHeightClass: string;
+    label: string;
+    eyebrow: string;
+    headline: string;
+    subtext: string;
+    cta: string;
+  }
 > = {
   leaderboard: {
     minHeightClass: 'min-h-[96px]',
-    dimensions: '728 × 90',
     label: 'Leaderboard Sponsor Slot',
-  },
-  sidebar: {
-    minHeightClass: 'min-h-[250px]',
-    dimensions: '300 × 250',
-    label: 'Sidebar Sponsor Slot',
+    eyebrow: '1-Click Cloud Deploy',
+    headline: 'Skip Linux server setup — deploy n8n, Open WebUI, or Uptime Kuma in 60s',
+    subtext: 'Automatic HTTPS, Docker templates, and $20 free trial credit on Railway.',
+    cta: 'Claim $20 Credit',
   },
   'in-content': {
     minHeightClass: 'min-h-[120px]',
-    dimensions: 'Responsive Native',
     label: 'In-Content Sponsor Slot',
+    eyebrow: 'Cut Your SaaS Bill',
+    headline: 'Replace $60+/mo in SaaS subscriptions with a single $5/mo container stack',
+    subtext: 'Start with $20 free Railway hosting credit — no server maintenance required.',
+    cta: 'Try Railway Free',
+  },
+  sidebar: {
+    minHeightClass: 'min-h-[250px]',
+    label: 'Sidebar Sponsor Slot',
+    eyebrow: 'Instant Hosting',
+    headline: 'Launch this stack in 1 click on Railway',
+    subtext: 'Get $20 in free compute credits, instant SSL, and zero DevOps overhead.',
+    cta: 'Deploy Now ($20 Free)',
   },
   footer: {
     minHeightClass: 'min-h-[96px]',
-    dimensions: '728 × 90',
     label: 'Footer Sponsor Slot',
+    eyebrow: 'Ready to Self-Host?',
+    headline: 'Own your data without managing raw servers — start with $20 on Railway',
+    subtext: 'Pay only for usage with instant Git & Docker deployments.',
+    cta: 'Get $20 Free Credit',
   },
 };
 
@@ -72,30 +91,34 @@ export function AdSlot({ slot, className = '' }: AdSlotProps) {
     );
   }
 
+  const isSidebar = slot === 'sidebar';
+
   return (
     <aside
       data-ad-slot={slot}
       aria-label={config.label}
-      className={`w-full rounded-xl border border-emerald-500/25 bg-gradient-to-r from-slate-900/90 via-slate-900/80 to-emerald-950/30 px-5 py-4 flex flex-col sm:flex-row items-center justify-between gap-4 ${config.minHeightClass} ${className}`}
+      className={`w-full rounded-2xl border border-emerald-500/25 bg-gradient-to-r from-slate-900/95 via-slate-900/85 to-emerald-950/35 px-5 py-4 flex ${
+        isSidebar
+          ? 'flex-col items-start justify-between gap-4'
+          : 'flex-col sm:flex-row items-center justify-between gap-4'
+      } ${config.minHeightClass} ${className}`}
     >
-      <div className="text-center sm:text-left">
+      <div className={isSidebar ? 'text-left' : 'text-center sm:text-left'}>
         <span className="inline-flex items-center gap-1.5 font-mono text-[11px] uppercase tracking-wider text-emerald-400">
-          Featured Cloud Partner
+          {config.eyebrow}
         </span>
-        <p className="mt-1 text-sm font-semibold text-white">
-          Deploy self-hosted Docker apps in 1 click on Railway — get $20 free credit
-        </p>
-        <p className="mt-0.5 text-xs text-slate-400">
-          Automatic HTTPS, zero server setup, and instant Git/Docker deploys.
-        </p>
+        <p className="mt-1 text-sm font-semibold text-white">{config.headline}</p>
+        <p className="mt-1 text-xs text-slate-400">{config.subtext}</p>
       </div>
       <a
         href={RAILWAY_AFFILIATE_URL}
         target="_blank"
         rel="noopener noreferrer sponsored"
-        className="shrink-0 inline-flex items-center gap-2 rounded-lg bg-emerald-500 px-4 py-2 text-xs font-semibold text-slate-950 transition hover:bg-emerald-400"
+        className={`shrink-0 inline-flex items-center justify-center gap-2 rounded-lg bg-emerald-500 px-4 py-2 text-xs font-bold text-slate-950 transition hover:bg-emerald-400 ${
+          isSidebar ? 'w-full' : ''
+        }`}
       >
-        <span>Claim $20 Railway Credit</span>
+        <span>{config.cta}</span>
         <span aria-hidden="true">↗</span>
       </a>
     </aside>
