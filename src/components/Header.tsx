@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { SITE_NAME } from '@/lib/monetization';
+import { RAILWAY_AFFILIATE_URL, SITE_NAME } from '@/lib/monetization';
 
 export function Header() {
   return (
@@ -46,10 +46,19 @@ export function Header() {
           </Link>
           <Link
             href="/#hosts"
-            className="hidden sm:inline-flex rounded-md border border-emerald-500/30 bg-emerald-500/10 px-3 py-1.5 text-sm font-medium text-emerald-300 transition hover:bg-emerald-500/20 focus-visible:outline-2 focus-visible:outline-emerald-400"
+            className="hidden md:inline-flex rounded-md px-3 py-1.5 text-sm font-medium text-slate-300 transition hover:bg-slate-900 hover:text-white focus-visible:outline-2 focus-visible:outline-emerald-400"
           >
             Cloud Hosts
           </Link>
+          <a
+            href={RAILWAY_AFFILIATE_URL}
+            target="_blank"
+            rel="noopener noreferrer sponsored"
+            className="hidden sm:inline-flex items-center gap-1.5 rounded-lg bg-emerald-500 px-3.5 py-1.5 text-xs font-bold text-slate-950 shadow-sm shadow-emerald-500/20 transition hover:bg-emerald-400"
+          >
+            <span>Start Free ($20)</span>
+            <span aria-hidden="true">↗</span>
+          </a>
         </nav>
       </div>
     </header>
